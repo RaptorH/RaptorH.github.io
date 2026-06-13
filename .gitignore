@@ -12,3 +12,37 @@ __pycache__/
 .DS_Store
 
 Gemfile.lock
+
+# Local Python environments
+.venv/
+venv/
+env/
+
+# Python packaging and tooling
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Local data and model artifacts
+data/raw/
+data/interim/
+data/processed/
+models/
+mlruns/
+wandb/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Jekyll generated site output
+_site/
